@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="todo-app">
+    <h1>My Tasks</h1>
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Task title..." />
+      <input type="text" id="task-category" placeholder="Category..." />
+      <select id="task-priority">
+        <option>Low</option>
+        <option selected>Medium</option>
+        <option>High</option>
+      </select>
+      <button type="submit">Save</button>
+    </form>
+    <section id="task-list" class="task-list"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

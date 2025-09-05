@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1e1e2f;
+  color: #f1f1f1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+.todo-app {
+  background: #29293d;
+  padding: 25px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.todo-app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00d9ff;
+}
+
+#task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#task-form input,
+#task-form select,
+#task-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  outline: none;
+}
+
+#task-form input,
+#task-form select {
+  background-color: #3b3b52;
+  color: #f1f1f1;
+}
+
+#task-form button {
+  background-color: #00d9ff;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+#task-form button:hover {
+  background-color: #00b5d1;
+}
+
+.task-list {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.task-item {
+  background-color: #3b3b52;
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.task-item.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-title {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.task-meta {
+  font-size: 0.85em;
+  color: #bdbdbd;
+  margin-top: 5px;
+}
+
+.task-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.task-actions button {
+  background-color: transparent;
+  border: 1px solid #888;
+  color: #f1f1f1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.task-actions button:hover {
+  background-color: #00b5d1;
+  border-color: #00b5d1;
+  color: #000;
+}
